@@ -117,6 +117,25 @@ main {
 
 .welcomeScreen li { margin-bottom: 0.35rem; }
 
+/* Intro / Home */
+.intro-layout {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2.5rem;
+}
+
+.intro-text { flex: 1; }
+
+.profile-photo {
+    width: 260px;
+    height: 320px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
 /* Images */
 figure { margin: 1.5rem 0; }
 
@@ -151,6 +170,18 @@ figcaption {
 
 .footer-nav { display: flex; gap: 0.5rem; flex-wrap: wrap; }
 .footer-nav a { font-size: 0.85rem; }
+
+@media (max-width: 600px) {
+    .intro-layout {
+        flex-direction: column-reverse;
+        gap: 1.5rem;
+    }
+
+    .profile-photo {
+        width: 160px;
+        height: 195px;
+    }
+}
 
 @media (max-width: 480px) {
     .site-header { padding-top: 2rem; }
